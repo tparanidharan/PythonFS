@@ -11,7 +11,7 @@ tax = .03
 
 money_left = money - item - (item * tax)
 
-print("Money Left: $" + str(money_left))
+print("Money Left: $" + str(money_left) + " after buying an item that costs $" + str(item) + " with a tax of " + str(tax * 100) + "%")
 
 print(50 - 15 - (15 * .03))
 
